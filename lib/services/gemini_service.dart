@@ -5,12 +5,18 @@ import 'package:flutter_dotenv/flutter_dotenv.dart';
 class GeminiService {
   final String _apiKey = dotenv.get('GEMINI_API_KEY', fallback: '');
 
-  static const String _model = 'gemini-1.5-flash';
-  static const String _baseUrl = 'https://generativelanguage.googleapis.com/v1beta/models/$_model:generateContent';
+  // Using the endpoint and model from your curl command
+  static const String _baseUrl = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent';
 
   Future<String> generateText(String prompt) async {
     try {
-      final Uri url = Uri.parse('$_baseUrl?key=$_apiKey');
+      if (_apiKey.isEmpty) {
+        print('--- GEMINI ERROR: API KEY IS EMPTY ---');
+        return 'Error: API Key is missing. Check your .env file.';
+      }
+
+      final Uri url = Uri.parse(_baseUrl);
+      print('--- CALLING GEMINI API (v1beta) ---');
 
       final Map<String, dynamic> requestBody = {
         "contents": [
@@ -24,7 +30,10 @@ class GeminiService {
 
       final response = await http.post(
         url,
-        headers: {'Content-Type': 'application/json'},
+        headers: {
+          'Content-Type': 'application/json',
+          'X-goog-api-key': _apiKey,
+        },
         body: jsonEncode(requestBody),
       );
 
