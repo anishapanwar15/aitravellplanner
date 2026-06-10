@@ -1,0 +1,105 @@
+{
+  "project_info": {
+    "project_number": "480924710758",
+    "project_id": "travelplanner525",
+    "storage_bucket": "travelplanner525.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:480924710758:android:41793a02ceb653594a3aa7",
+        "android_client_info": {
+          "package_name": "com.aitravellplanner"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "480924710758-5bi139jvmfjcrs8na8qlnoc59uji6u55.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDobx7iYX29upf5FArAJywHtdVTPbwKsTk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "480924710758-5bi139jvmfjcrs8na8qlnoc59uji6u55.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:480924710758:android:dbc90f127310fdc34a3aa7",
+        "android_client_info": {
+          "package_name": "com.aitravellplanner.aitravellplanner"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "480924710758-5bi139jvmfjcrs8na8qlnoc59uji6u55.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDobx7iYX29upf5FArAJywHtdVTPbwKsTk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "480924710758-5bi139jvmfjcrs8na8qlnoc59uji6u55.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:480924710758:android:fd690ebe0e8fc5c44a3aa7",
+        "android_client_info": {
+          "package_name": "com.example.travel_planner525"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "480924710758-nd142770fhomdu3aarptobkehsfct0tt.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.travel_planner525",
+            "certificate_hash": "51acfa23feed1c32fc1be39a549e4e40422c9e3b"
+          }
+        },
+        {
+          "client_id": "480924710758-5bi139jvmfjcrs8na8qlnoc59uji6u55.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDobx7iYX29upf5FArAJywHtdVTPbwKsTk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "480924710758-5bi139jvmfjcrs8na8qlnoc59uji6u55.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
